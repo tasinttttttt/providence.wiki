@@ -1,6 +1,3 @@
-
-# Installing providence for localhost using Vagrant
-
 ### Prerequisites:
 - Download and install Virtualbox [link](https://www.virtualbox.org/wiki/Downloads)
 - Download and install Vagrant [link](https://www.vagrantup.com/)
